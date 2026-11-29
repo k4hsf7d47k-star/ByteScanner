@@ -1,0 +1,23 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+		A1B2C3D4E5F6 /* ByteScanner.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ByteScanner.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A1B2C3D4E5F7 = {isa = PBXGroup; children = (A1B2C3D4E5F8, A1B2C3D4E5F9); sourceTree = "<group>"; };
+		A1B2C3D4E5F8 /* ByteScanner */ = {isa = PBXGroup; children = (A1B2C3D4E5FA, A1B2C3D4E5FB, A1B2C3D4E5FC); path = ByteScanner; sourceTree = "<group>"; };
+		A1B2C3D4E5F9 /* Products */ = {isa = PBXGroup; children = (A1B2C3D4E5F6); name = Products; sourceTree = "<group>"; };
+		A1B2C3D4E5FA /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		A1B2C3D4E5FB /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		A1B2C3D4E5FC /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A1B2C3D4E5FD /* ByteScanner */ = {isa = PBXNativeTarget; buildConfigurationList = A1B2C3D4E5FE; buildPhases = (A1B2C3D4E5FF); buildRules = (); dependencies = (); name = ByteScanner; productName = ByteScanner; productReference = A1B2C3D4E5F6; productType = "com.apple.product-type.application"; };
+		A1B2C3D4E5FF /* Sources */ = {isa = PBXSourcesBuildPhase; files = (A1B2C3D4E600, A1B2C3D4E601); runOnlyForDeploymentPostprocessing = 0; };
+		A1B2C3D4E600 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5FA; };
+		A1B2C3D4E601 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5FB; };
+		A1B2C3D4E5FE /* Build configuration list for PBXNativeTarget "ByteScanner" */ = {isa = XCConfigurationList; buildConfigurations = (A1B2C3D4E602); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		A1B2C3D4E602 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; INFOPLIST_FILE = ByteScanner/Info.plist; LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks"); PRODUCT_BUNDLE_IDENTIFIER = com.freddy.ByteScanner; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2"; }; name = Release; };
+	};
+	rootObject = A1B2C3D4E5F7;
+}
