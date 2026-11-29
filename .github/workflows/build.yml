@@ -1,0 +1,32 @@
+name: Build iOS IPA
+
+on:
+  push:
+    branches: [ "main" ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: macos-13
+
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v4
+
+    - name: Select Xcode version
+      run: sudo xcode-select -s /Applications/Xcode_15.0.1.app
+
+    - name: Build and Archive
+      run: |
+        # CẢNH BÁO: Lệnh này sẽ báo lỗi vì mày đéo có file Project
+        xcodebuild -project ByteScanner.xcodeproj -scheme ByteScanner -sdk iphoneos -configuration Release -archivePath $PWD/build/ByteScanner.xcarchive archive CODE_SIGNING_ALLOWED=NO
+        mkdir -p build/Payload
+        cp -r build/ByteScanner.xcarchive/Products/Applications/ByteScanner.app build/Payload/
+        cd build
+        zip -r ByteScanner.ipa Payload
+
+    - name: Upload IPA Artifact
+      uses: actions/upload-artifact@v4
+      with:
+        name: ByteScanner-IPA
+        path: build/ByteScanner.ipa
